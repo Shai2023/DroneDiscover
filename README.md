@@ -40,15 +40,19 @@ This was a five-member collaborative university project. The work was carried ou
 - `camdetect.py` — HOG + SVM waste-detection prototype
 - `drone_camera.py` — YOLO-based camera detection and Flask streaming prototype
 - `requirements.txt` — base Python dependencies
-- `docs/` — project presentation and supporting material (if added)
+- `docs/` — supporting project documentation
+- `CE CP1 ...pdf` — original graduation project report
 
 ## Setup notes
 
-The code depends on external assets and framework files that are not included in this repository, including the trained model files and the YOLO project modules referenced by `drone_camera.py`. Add those assets before attempting to run the prototypes.
+The code depends on external assets and framework files that are not included in this repository, including `models.dat`, the trained YOLO weights, the YOLO `models/` and `utils/` modules, and the Flask HTML templates. Add the compatible assets before attempting to run the prototypes.
+
+The original project presentation is retained separately and has not yet been uploaded to this repository.
 
 This repository is an academic portfolio project and is shared for educational purposes.
 
 
 ## Project documentation
 
-- [Project Report (PDF)](CE%20CP1%20...pdf) — Original graduation project report.
+- [Original graduation project report (PDF)](CE%20CP1%20...pdf)
+- Original project presentation: pending upload.
