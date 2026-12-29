@@ -47,3 +47,8 @@ This was a five-member collaborative university project. The work was carried ou
 The code depends on external assets and framework files that are not included in this repository, including the trained model files and the YOLO project modules referenced by `drone_camera.py`. Add those assets before attempting to run the prototypes.
 
 This repository is an academic portfolio project and is shared for educational purposes.
+
+
+## Project documentation
+
+- [Project Report (PDF)](CE%20CP1%20...pdf) — Original graduation project report.
