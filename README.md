@@ -13,10 +13,10 @@ The original project presentation describes a drone-assisted urban monitoring co
 ## Project visuals
 
 ### Project poster
-![DroneDiscover project poster](docs/dronediscover-poster.jpg)
+![DroneDiscover project poster](dronediscover-poster.jpg)
 
 ### Prototype demonstration
-![DroneDiscover drone prototype and controller](docs/dronediscover-demo.jpg)
+![DroneDiscover drone prototype and controller](dronediscover-demo.jpg)
 
 ## Available code components
 
