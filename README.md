@@ -55,4 +55,4 @@ This repository is an academic portfolio project and is shared for educational p
 ## Project documentation
 
 - [Original graduation project report (PDF)](CE%20CP1%20...pdf)
-- Original project presentation: pending upload.
+- [Original project presentation (PowerPoint)](%D9%86%D8%B3%D8%AE%D8%A9%20Drone%20Discover-presentation.3.pptx)
